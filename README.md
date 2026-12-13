@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **19** | 12 | 7 | 0 | `2026-12-13` |
+| **20** | 12 | 8 | 0 | `2026-12-13` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (19)
+### DSA (20)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -21,20 +21,21 @@
 | 0003 | [Kadane's Algorithm](./DSA/Set-1/kadane's-algorithm) | [JAVA](./DSA/Set-1/kadane's-algorithm/solution.java) | 🟡 Medium | `Set-1` | `2026-11-28` |
 | 0004 | [Longest Consecutive Sequence in an Array](./DSA/Set-1/longest-consecutive-sequence-in-an-array) | [JAVA](./DSA/Set-1/longest-consecutive-sequence-in-an-array/solution.java) | 🟡 Medium | `Set-1` | `2026-11-29` |
 | 0005 | [Majority Element-II](./DSA/Set-1/majority-element-ii) | [JAVA](./DSA/Set-1/majority-element-ii/solution.java) | 🟡 Medium | `Set-1` | `2026-11-29` |
-| 0006 | [Next Permutation](./DSA/Set-1/next-permutation) | [JAVA](./DSA/Set-1/next-permutation/solution.java) | ⚪ Unspecified | `Set-1` | `2026-12-13` |
-| 0007 | [896. Pattern 1](./DSA/General/pattern-1) | [JAVA](./DSA/General/pattern-1/solution.java) | 🟢 Easy | `General` | `2026-11-05` |
-| 0008 | [898. Pattern 10](./DSA/General/pattern-10) | [JAVA](./DSA/General/pattern-10/solution.java) | 🟢 Easy | `General` | `2026-11-05` |
-| 0009 | [907. Pattern 11](./DSA/General/pattern-11) | [JAVA](./DSA/General/pattern-11/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
-| 0010 | [953. Pattern 2](./DSA/General/pattern-2) | [JAVA](./DSA/General/pattern-2/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
-| 0011 | [975. Pattern 3](./DSA/General/pattern-3) | [JAVA](./DSA/General/pattern-3/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
-| 0012 | [984. Pattern 4](./DSA/General/pattern-4) | [JAVA](./DSA/General/pattern-4/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
-| 0013 | [986. Pattern 5](./DSA/General/pattern-5) | [JAVA](./DSA/General/pattern-5/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
-| 0014 | [995. Pattern 6](./DSA/General/pattern-6) | [JAVA](./DSA/General/pattern-6/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
-| 0015 | [997. Pattern 7](./DSA/General/pattern-7) | [JAVA](./DSA/General/pattern-7/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
-| 0016 | [1006. Pattern 8](./DSA/General/pattern-8) | [JAVA](./DSA/General/pattern-8/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
-| 0017 | [1008. Pattern 9](./DSA/General/pattern-9) | [JAVA](./DSA/General/pattern-9/solution.java) | 🟢 Easy | `General` | `2026-11-07` |
-| 0018 | [Sort an array of 0's 1's and 2's](./DSA/Set-1/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Set-1/sort-an-array-of-0's-1's-and-2's/solution.java) | 🟡 Medium | `Set-1` | `2026-11-24` |
-| 0019 | [Two Sum](./DSA/Set-1/two-sum) | [JAVA](./DSA/Set-1/two-sum/solution.java) | 🟢 Easy | `Set-1` | `2026-11-24` |
+| 0006 | [Maximum Product Subarray In An Array](./DSA/Set-1/maximum-product-subarray-in-an-array) | [JAVA](./DSA/Set-1/maximum-product-subarray-in-an-array/solution.java) | ⚪ Unspecified | `Set-1` | `2026-12-13` |
+| 0007 | [Next Permutation](./DSA/Set-1/next-permutation) | [JAVA](./DSA/Set-1/next-permutation/solution.java) | ⚪ Unspecified | `Set-1` | `2026-12-13` |
+| 0008 | [896. Pattern 1](./DSA/General/pattern-1) | [JAVA](./DSA/General/pattern-1/solution.java) | 🟢 Easy | `General` | `2026-11-05` |
+| 0009 | [898. Pattern 10](./DSA/General/pattern-10) | [JAVA](./DSA/General/pattern-10/solution.java) | 🟢 Easy | `General` | `2026-11-05` |
+| 0010 | [907. Pattern 11](./DSA/General/pattern-11) | [JAVA](./DSA/General/pattern-11/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
+| 0011 | [953. Pattern 2](./DSA/General/pattern-2) | [JAVA](./DSA/General/pattern-2/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
+| 0012 | [975. Pattern 3](./DSA/General/pattern-3) | [JAVA](./DSA/General/pattern-3/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
+| 0013 | [984. Pattern 4](./DSA/General/pattern-4) | [JAVA](./DSA/General/pattern-4/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
+| 0014 | [986. Pattern 5](./DSA/General/pattern-5) | [JAVA](./DSA/General/pattern-5/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
+| 0015 | [995. Pattern 6](./DSA/General/pattern-6) | [JAVA](./DSA/General/pattern-6/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
+| 0016 | [997. Pattern 7](./DSA/General/pattern-7) | [JAVA](./DSA/General/pattern-7/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
+| 0017 | [1006. Pattern 8](./DSA/General/pattern-8) | [JAVA](./DSA/General/pattern-8/solution.java) | 🟢 Easy | `General` | `2026-11-13` |
+| 0018 | [1008. Pattern 9](./DSA/General/pattern-9) | [JAVA](./DSA/General/pattern-9/solution.java) | 🟢 Easy | `General` | `2026-11-07` |
+| 0019 | [Sort an array of 0's 1's and 2's](./DSA/Set-1/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Set-1/sort-an-array-of-0's-1's-and-2's/solution.java) | 🟡 Medium | `Set-1` | `2026-11-24` |
+| 0020 | [Two Sum](./DSA/Set-1/two-sum) | [JAVA](./DSA/Set-1/two-sum/solution.java) | 🟢 Easy | `Set-1` | `2026-11-24` |
 
 ---
 
